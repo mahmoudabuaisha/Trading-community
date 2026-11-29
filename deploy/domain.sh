@@ -19,6 +19,7 @@ DOMAIN_IP="$(getent ahostsv4 "$DOMAIN" | awk '{print $1; exit}' || true)"
 if [ -n "$SERVER_IP" ] && [ "$DOMAIN_IP" != "$SERVER_IP" ]; then
     echo "The domain $DOMAIN points to '${DOMAIN_IP:-nothing}', not to this server ($SERVER_IP)."
     echo "Add an A record for $DOMAIN (and www) with the value $SERVER_IP at your domain provider, wait a few minutes, then run this again."
+    echo "On Cloudflare: set both records to 'DNS only' (grey cloud) while running this script; turn the proxy on afterwards."
     exit 1
 fi
 
@@ -40,3 +41,4 @@ set_env SANCTUM_STATEFUL_DOMAINS "${DOMAIN},www.${DOMAIN}"
 php artisan config:cache
 
 echo "Done. Open https://${DOMAIN} — members sign in again once, since cookies now belong to the domain."
+echo "Using Cloudflare? Set SSL/TLS to 'Full (strict)', switch the records to Proxied (orange cloud), then run: bash deploy/cloudflare.sh"
