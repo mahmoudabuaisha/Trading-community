@@ -19,6 +19,14 @@ use Illuminate\Support\Facades\Route;
 
 Route::view('/reset-password/{token}', 'app')->name('password.reset');
 
+// The ads.txt file AdSense looks for at the site's root (only once ADSENSE_CLIENT is set).
+Route::get('/ads.txt', function () {
+    $client = (string) config('services.adsense.client');
+    abort_unless(str_starts_with($client, 'ca-pub-'), 404);
+
+    return response('google.com, '.substr($client, 3).", DIRECT, f08c47fec0942fa0\n", 200, ['Content-Type' => 'text/plain']);
+});
+
 // "Sign in with Google" (off until GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET are set).
 Route::middleware('throttle:20,1')->group(function (): void {
     Route::get('/auth/google', [GoogleController::class, 'redirect']);

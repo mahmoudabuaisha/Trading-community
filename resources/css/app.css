@@ -7706,3 +7706,34 @@ a.btn-metal {
         grid-column: 1 / -1;
     }
 }
+
+/* ── Privacy policy ─────────────────────────────────────────────────── */
+.legal {
+    inline-size: min(760px, 100%);
+    margin: var(--space-6) auto;
+    padding: var(--space-6);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: rgba(10, 9, 7, 0.82);
+    backdrop-filter: blur(8px);
+    line-height: 1.8;
+}
+.legal h1 {
+    color: var(--gold-200);
+}
+.legal h2 {
+    margin-block: var(--space-5) var(--space-2);
+    color: var(--gold-300);
+    font-size: var(--text-lg);
+}
+.legal p {
+    color: var(--text-soft);
+    max-inline-size: 70ch;
+}
+.auth-legal {
+    display: block;
+    margin-block-start: var(--space-2);
+    color: var(--text-muted);
+    font-size: var(--text-xs);
+    text-align: center;
+}

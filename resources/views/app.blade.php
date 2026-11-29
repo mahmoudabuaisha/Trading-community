@@ -23,6 +23,13 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ url('/images/sn-tasks-social.jpg') }}">
 
+    @php($adsense = config('services.adsense.client'))
+    {{-- Google AdSense (off until ADSENSE_CLIENT is set). Subscribers and staff browse without ads. --}}
+    @if ($adsense && ! auth()->user()?->hasActiveSubscription() && ! auth()->user()?->isStaff())
+        <meta name="google-adsense-account" content="{{ $adsense }}">
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ urlencode($adsense) }}" crossorigin="anonymous"></script>
+    @endif
+
     @vite(['resources/js/main.ts'])
 </head>
 <body>

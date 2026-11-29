@@ -279,6 +279,7 @@ async function submit(): Promise<void> {
                     </button>
                 </div>
                 <OfficialLinks compact class="auth-links" />
+                <RouterLink :to="{ name: 'privacy' }" class="auth-legal">{{ t('privacyPolicy.title') }}</RouterLink>
             </div>
         </section>
     </main>

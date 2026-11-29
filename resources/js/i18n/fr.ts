@@ -607,6 +607,55 @@ export const fr: Messages = {
             other: 'Lien',
         },
     },
+    privacyPolicy: {
+        title: 'Politique de confidentialité',
+        updated: 'Dernière mise à jour : novembre 2026',
+        back: 'Retour',
+        intro: 'Cette page explique quelles données SN Tasks collecte, pourquoi, et comment vous les contrôlez.',
+        sections: [
+            {
+                head: 'Données collectées',
+                body: [
+                    "Données du compte : nom, e-mail et mot de passe (stocké chiffré), et votre genre si vous choisissez de l'indiquer.",
+                    'Ce que vous écrivez : tâches, objectifs, habitudes, notes, images importées, achats et points.',
+                    "Données techniques nécessaires : cookies de session, type d'appareil et de navigateur pour protéger votre compte.",
+                ],
+            },
+            {
+                head: 'Utilisation',
+                body: [
+                    'Faire fonctionner votre compte, vous montrer vos données à vous seul, et calculer points, succès et classement selon vos réglages de confidentialité.',
+                    'Nous ne vendons jamais vos données.',
+                ],
+            },
+            {
+                head: 'Publicité (Google AdSense)',
+                body: [
+                    "La plateforme peut afficher des annonces Google. Google et ses partenaires utilisent des cookies pour diffuser des annonces selon vos visites sur ce site et d'autres.",
+                    'Vous pouvez désactiver les annonces personnalisées sur adssettings.google.com, et en savoir plus sur policies.google.com/technologies/ads.',
+                    'Les abonnés naviguent sans publicité.',
+                ],
+            },
+            {
+                head: 'Services externes',
+                body: [
+                    'Connexion Google : nous recevons seulement votre nom et votre e-mail vérifié.',
+                    "Assistant IA et traduction automatique (si activés) : le message ou le texte est envoyé à Anthropic pour traitement et n'est pas utilisé pour entraîner leurs modèles.",
+                ],
+            },
+            {
+                head: 'Vos droits',
+                body: [
+                    'Vous pouvez modifier vos données dans votre profil, choisir ce que voient les autres, et télécharger une copie de vos données.',
+                    'Pour supprimer définitivement votre compte et ses données, contactez-nous.',
+                ],
+            },
+            {
+                head: 'Contact',
+                body: ['Questions : Telegram @sntradesupport ou la conversation privée dans la plateforme.'],
+            },
+        ],
+    },
     privacy: {
         showEmblem: 'Afficher mon badge',
         showEmblemHint: 'Le badge à côté de votre nom.',

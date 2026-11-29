@@ -9,6 +9,8 @@ const routes: RouteRecordRaw[] = [
         name: 'public-portfolio',
         component: () => import('../views/PublicPortfolioView.vue'),
     },
+    // The privacy policy, for visitors and members alike.
+    { path: '/privacy', name: 'privacy', component: () => import('../views/PrivacyView.vue') },
     { path: '/', name: 'auth', component: () => import('../views/AuthView.vue'), meta: { guest: true } },
     {
         path: '/reset-password/:token',

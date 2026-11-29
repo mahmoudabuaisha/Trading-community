@@ -603,6 +603,55 @@ export const en: Messages = {
             other: 'Link',
         },
     },
+    privacyPolicy: {
+        title: 'Privacy policy',
+        updated: 'Last updated: November 2026',
+        back: 'Back',
+        intro: 'This page explains what data SN Tasks collects, why, and how you control it.',
+        sections: [
+            {
+                head: 'Data we collect',
+                body: [
+                    'Account data: name, email and password (stored hashed), and your gender if you choose to give it.',
+                    'What you write in the platform: tasks, goals, habits, notes, pictures you upload, purchases and points.',
+                    'Necessary technical data: session cookies, and device and browser type to protect your account.',
+                ],
+            },
+            {
+                head: 'How we use it',
+                body: [
+                    'To run your account and show your data to you alone, and to count your points, achievements and ranking under your privacy settings.',
+                    'We never sell your data.',
+                ],
+            },
+            {
+                head: 'Advertising (Google AdSense)',
+                body: [
+                    'The platform may show ads from Google. Google and its partners use cookies to serve ads based on your visits to this and other sites.',
+                    "You can turn off personalised ads in Google's ad settings at adssettings.google.com, and learn more at policies.google.com/technologies/ads.",
+                    'Subscribers browse without ads.',
+                ],
+            },
+            {
+                head: 'Outside services',
+                body: [
+                    'Sign in with Google: we receive only your name and verified email.',
+                    'The AI assistant and automatic translation (when enabled): the message or text is sent to Anthropic for processing and is not used to train their models.',
+                ],
+            },
+            {
+                head: 'Your rights',
+                body: [
+                    'You can edit your data in your profile, control what others see in the privacy settings, and download a copy of your data.',
+                    'To delete your account and all its data for good, contact us and we will do it.',
+                ],
+            },
+            {
+                head: 'Contact',
+                body: ['Questions: Telegram @sntradesupport or the private conversation inside the platform.'],
+            },
+        ],
+    },
     privacy: {
         showEmblem: 'Show my badge',
         showEmblemHint: 'The badge next to your name.',
