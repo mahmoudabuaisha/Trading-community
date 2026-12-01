@@ -41,6 +41,8 @@ return [
         'client_id' => env('GOOGLE_CLIENT_ID'),
         'client_secret' => env('GOOGLE_CLIENT_SECRET'),
         'redirect' => rtrim((string) env('APP_URL'), '/').'/auth/google/callback',
+        // Google Search Console: the content of its "HTML tag" verification method.
+        'site_verification' => env('GOOGLE_SITE_VERIFICATION'),
     ],
 
     // Google AdSense: the publisher id, e.g. ca-pub-1234567890123456. Empty keeps ads off.

@@ -19,6 +19,21 @@ use Illuminate\Support\Facades\Route;
 
 Route::view('/reset-password/{token}', 'app')->name('password.reset');
 
+// Search engines: crawl the public pages, skip the members' space and the API.
+Route::get('/robots.txt', fn () => response(
+    "User-agent: *\nAllow: /\nDisallow: /app\nDisallow: /api/\nDisallow: /reset-password\nDisallow: /media/\n\nSitemap: ".url('/sitemap.xml')."\n",
+    200,
+    ['Content-Type' => 'text/plain'],
+));
+Route::get('/sitemap.xml', fn () => response(
+    '<?xml version="1.0" encoding="UTF-8"?>'."\n".'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    .'<url><loc>'.url('/').'</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>'
+    .'<url><loc>'.url('/privacy').'</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>'
+    .'</urlset>',
+    200,
+    ['Content-Type' => 'application/xml'],
+));
+
 // The ads.txt file AdSense looks for at the site's root (only once ADSENSE_CLIENT is set).
 Route::get('/ads.txt', function () {
     $client = (string) config('services.adsense.client');
