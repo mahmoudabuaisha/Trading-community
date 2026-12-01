@@ -43,7 +43,7 @@ return [
         'redirect' => rtrim((string) env('APP_URL'), '/').'/auth/google/callback',
     ],
 
-    // Google AdSense: the publisher id, e.g. ca-pub-1682938371697496. Empty keeps ads off.
+    // Google AdSense: the publisher id, e.g. ca-pub-1234567890123456. Empty keeps ads off.
     'adsense' => [
         'client' => env('ADSENSE_CLIENT'),
     ],
