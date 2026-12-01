@@ -24,9 +24,11 @@
     <meta name="twitter:image" content="{{ url('/images/sn-tasks-social.jpg') }}">
 
     @php($adsense = config('services.adsense.client'))
-    {{-- Google AdSense (off until ADSENSE_CLIENT is set). Subscribers and staff browse without ads. --}}
-    @if ($adsense && ! auth()->user()?->hasActiveSubscription() && ! auth()->user()?->isStaff())
+    {{-- Google AdSense: the account tag lets Google verify the site; the script loads only when ads are switched on in the admin center, and never for subscribers or staff. --}}
+    @if ($adsense)
         <meta name="google-adsense-account" content="{{ $adsense }}">
+    @endif
+    @if ($adsense && \App\Http\Controllers\AdsController::settings()['enabled'] && ! auth()->user()?->hasActiveSubscription() && ! auth()->user()?->isStaff())
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ urlencode($adsense) }}" crossorigin="anonymous"></script>
     @endif
 

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import {
     ArrowLeft,
     ArrowRight,
@@ -264,6 +265,8 @@ const chart = computed(() => {
                 </div>
             </div>
         </div>
+
+        <AdSlot place="home" />
 
         <DailyTip />
 

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import { Check, Crown, Download, ExternalLink, ShoppingBag, Star } from 'lucide-vue-next'
 import { computed, onMounted, ref } from 'vue'
 import ConfirmDialog from '../components/ConfirmDialog.vue'
@@ -231,5 +232,6 @@ const toggleUse = (item: StoreItem) =>
             @confirm="confirmBuy"
             @cancel="buying = null"
         />
+        <AdSlot place="lists" />
     </section>
 </template>

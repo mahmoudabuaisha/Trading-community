@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import { Sparkles } from 'lucide-vue-next'
 import EmptyState from '../components/EmptyState.vue'
 import { formatDate, messages, t } from '../i18n'
@@ -31,5 +32,6 @@ const workspace = useWorkspaceStore()
             </article>
         </div>
         <EmptyState v-else :title="t('growth.emptyTitle')" :text="t('growth.emptyText')" />
+        <AdSlot place="content" />
     </section>
 </template>

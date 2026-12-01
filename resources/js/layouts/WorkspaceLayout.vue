@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import {
     Award,
     BarChart3,
@@ -251,6 +252,8 @@ async function signOut(): Promise<void> {
                         <span>{{ t('nav.signOut') }}</span>
                     </button>
                 </nav>
+
+                <AdSlot place="sidebar" />
 
                 <OfficialLinks compact />
 

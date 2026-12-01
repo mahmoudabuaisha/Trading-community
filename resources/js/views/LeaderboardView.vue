@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import { CalendarCheck, CircleCheckBig, Crown, Flame, Star, Trophy, Zap } from 'lucide-vue-next'
 import { computed, onMounted, ref, type Component } from 'vue'
 import NameEmblem from '../components/NameEmblem.vue'
@@ -143,5 +144,6 @@ onMounted(async () => {
                 </article>
             </div>
         </template>
+        <AdSlot place="lists" />
     </section>
 </template>

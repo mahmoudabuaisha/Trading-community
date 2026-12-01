@@ -7737,3 +7737,43 @@ a.btn-metal {
     font-size: var(--text-xs);
     text-align: center;
 }
+
+/* ── Ads: framed, labelled, space reserved so pages do not jump ─────── */
+.ad-slot {
+    position: relative;
+    display: grid;
+    gap: var(--space-1);
+    padding: var(--space-2) var(--space-3) var(--space-3);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-md);
+    background: var(--surface-sunken);
+    overflow: hidden;
+}
+.ad-slot__label {
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+}
+.ad-slot__unit {
+    min-block-size: 100px;
+}
+.ad-slot--home .ad-slot__unit,
+.ad-slot--lists .ad-slot__unit,
+.ad-slot--content .ad-slot__unit {
+    min-block-size: 120px;
+}
+.ad-slot--sidebar {
+    margin-block: var(--space-3);
+}
+.ad-slot--sidebar .ad-slot__unit {
+    min-block-size: 250px;
+}
+/* An unfilled unit (no ad for this visitor) collapses instead of leaving a hole. */
+.ad-slot:has(ins[data-ad-status='unfilled']) {
+    display: none;
+}
+@media (max-width: 980px) {
+    .ad-slot--sidebar {
+        display: none;
+    }
+}

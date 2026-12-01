@@ -652,6 +652,9 @@ export const en: Messages = {
             },
         ],
     },
+    ads: {
+        label: 'Advertisement',
+    },
     privacy: {
         showEmblem: 'Show my badge',
         showEmblemHint: 'The badge next to your name.',
@@ -1381,6 +1384,27 @@ export const en: Messages = {
         },
     },
     admin: {
+        adsHead: 'Ads (Google AdSense)',
+        adsSub: 'Where ads appear in the platform. Subscribers and staff never see ads.',
+        adsClient: 'Publisher account linked: {id}',
+        adsNoClient: 'No publisher account yet: add ADSENSE_CLIENT to .env on the server.',
+        adsEnabled: 'Show ads',
+        adsEnabledHint: 'When off, no ad code loads (only the verification tag stays).',
+        adsSlotPh: 'Ad unit id (data-ad-slot)',
+        adsSaved: 'Ad settings saved',
+        adsHow: 'For each place: in AdSense choose Ads → By ad unit → Display ads, name it, pick "Responsive", then copy the number in data-ad-slot and paste it here. An empty place shows no ad.',
+        adsPlaces: {
+            home: 'Home',
+            sidebar: 'Side menu',
+            content: 'Content pages',
+            lists: 'Store and top members',
+        },
+        adsPlaceHints: {
+            home: 'Between the day panel and the command center.',
+            sidebar: 'A box under the menu links (computers only).',
+            content: 'Under lessons, education and growth pages.',
+            lists: 'Under the store and the honour board.',
+        },
         linksHead: 'Official links',
         linksSub: 'Instagram and Telegram accounts shown in the menu and on the sign-in page.',
         linksAdd: 'Add a link',

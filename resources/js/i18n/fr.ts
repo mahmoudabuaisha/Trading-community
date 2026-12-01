@@ -656,6 +656,9 @@ export const fr: Messages = {
             },
         ],
     },
+    ads: {
+        label: 'Publicité',
+    },
     privacy: {
         showEmblem: 'Afficher mon badge',
         showEmblemHint: 'Le badge à côté de votre nom.',
@@ -1412,6 +1415,27 @@ export const fr: Messages = {
         },
     },
     admin: {
+        adsHead: 'Publicités (Google AdSense)',
+        adsSub: "Emplacements des annonces. Les abonnés et l'équipe ne voient jamais d'annonces.",
+        adsClient: 'Compte éditeur lié : {id}',
+        adsNoClient: 'Aucun compte éditeur : ajoutez ADSENSE_CLIENT dans .env sur le serveur.',
+        adsEnabled: 'Afficher les annonces',
+        adsEnabledHint: "Désactivé, aucun code publicitaire n'est chargé (seule la balise de vérification reste).",
+        adsSlotPh: 'ID du bloc (data-ad-slot)',
+        adsSaved: 'Réglages enregistrés',
+        adsHow: "Pour chaque emplacement : dans AdSense, Annonces → Par bloc d'annonces → Annonces display, nommez-le, choisissez « Responsive », puis copiez le nombre de data-ad-slot ici. Un emplacement vide n'affiche rien.",
+        adsPlaces: {
+            home: 'Accueil',
+            sidebar: 'Menu latéral',
+            content: 'Pages de contenu',
+            lists: 'Boutique et classement',
+        },
+        adsPlaceHints: {
+            home: 'Entre le tableau du jour et le centre de commande.',
+            sidebar: 'Un cadre sous les liens du menu (ordinateur seulement).',
+            content: 'Sous les leçons, la formation et la croissance.',
+            lists: "Sous la boutique et le tableau d'honneur.",
+        },
         linksHead: 'Liens officiels',
         linksSub: 'Comptes Instagram et Telegram affichés dans le menu et sur la page de connexion.',
         linksAdd: 'Ajouter un lien',

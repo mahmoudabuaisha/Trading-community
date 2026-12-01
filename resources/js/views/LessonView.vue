@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import { ArrowLeft, ArrowRight, Crown, Expand, Lock, X } from 'lucide-vue-next'
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
@@ -127,6 +128,7 @@ onMounted(async () => {
 
         <EmptyState v-else :title="t('education.missingTitle')" :text="t('education.missingText')" />
 
+        <AdSlot place="content" />
         <dialog
             v-if="viewing && lesson?.imageUrl"
             ref="viewer"

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import AdSlot from '../components/AdSlot.vue'
 import { ArrowLeft, ArrowRight, BookOpen, Crown, GraduationCap, Lock } from 'lucide-vue-next'
 import { computed, onMounted, ref } from 'vue'
 import EmptyState from '../components/EmptyState.vue'
@@ -58,5 +59,6 @@ onMounted(async () => {
             </RouterLink>
         </div>
         <EmptyState v-else :title="t('education.emptyTitle')" :text="t('education.emptyText')" />
+        <AdSlot place="content" />
     </section>
 </template>

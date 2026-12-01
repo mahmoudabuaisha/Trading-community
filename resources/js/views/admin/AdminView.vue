@@ -18,6 +18,7 @@ import {
 import { computed, onMounted, reactive, ref, watch, type Component } from 'vue'
 import AdminBadges from '../../components/admin/AdminBadges.vue'
 import AdminContent from '../../components/admin/AdminContent.vue'
+import AdminAds from '../../components/admin/AdminAds.vue'
 import AdminLinks from '../../components/admin/AdminLinks.vue'
 import AdminLessons from '../../components/admin/AdminLessons.vue'
 import AdminMessages from '../../components/admin/AdminMessages.vue'
@@ -427,6 +428,8 @@ function auditDetail(entry: AuditEntry): string {
         </div>
 
         <AdminLinks v-if="tab === 'content'" />
+
+        <AdminAds v-if="tab === 'content' && auth.isAdmin" />
 
         <AdminContent v-if="tab === 'content'" />
 

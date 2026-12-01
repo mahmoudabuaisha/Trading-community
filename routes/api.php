@@ -16,6 +16,7 @@ use App\Http\Controllers\Admin\SubscriptionController as AdminSubscriptionContro
 use App\Http\Controllers\Admin\ThreadController as AdminThreadController;
 use App\Http\Controllers\Admin\TranslationController as AdminTranslationController;
 use App\Http\Controllers\Admin\UserController as AdminUserController;
+use App\Http\Controllers\AdsController;
 use App\Http\Controllers\AssistantController;
 use App\Http\Controllers\Auth\AuthController;
 use App\Http\Controllers\Auth\GoogleController;
@@ -51,6 +52,7 @@ use Illuminate\Support\Facades\Route;
 // Phrases the administrators rewrote, in the visitor's language (the login page needs them too).
 Route::get('site-copy', [SiteCopyController::class, 'index']);
 Route::get('official-links', [OfficialLinksController::class, 'index']);
+Route::get('ads', [AdsController::class, 'index']);
 
 Route::prefix('auth')->group(function (): void {
     Route::get('providers', [GoogleController::class, 'providers']);
@@ -206,6 +208,8 @@ Route::middleware('auth:sanctum')->group(function (): void {
         Route::delete('store-categories/{category}', [AdminStoreCategoryController::class, 'destroy'])->middleware('area:store');
         // Each kind of content is guarded by its own area inside the controller.
         Route::put('official-links', [OfficialLinksController::class, 'update']);
+        Route::get('ads', [AdsController::class, 'adminIndex']);
+        Route::put('ads', [AdsController::class, 'update']);
         Route::get('site-copy', [SiteCopyController::class, 'adminIndex']);
         Route::put('site-copy', [SiteCopyController::class, 'save']);
         Route::get('translations/{type}/{id}', [AdminTranslationController::class, 'show'])->whereNumber('id');
